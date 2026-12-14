@@ -1,0 +1,16 @@
+OK: INF1 2027-01-11 ora 2
+OK: INF1 2027-01-11 ora 1
+ERRORE: Laboratorio già occupato: 2027-01-11 ora 2 - Lab Informatica 1 - 4AI (Rossi)
+ERRORE: Postazioni insufficienti per la classe 3BI
+OK: ELE1 2027-01-11 ora 2
+ERRORE: Ora non valida: 9
+
+INF1, 2027-01-11:
+2027-01-11 ora 1 - Lab Informatica 1 - 4AI (Bianchi)
+2027-01-11 ora 2 - Lab Informatica 1 - 4AI (Rossi)
+
+Occupazione settimanale:
+ELE1: 2,1%
+INF1: 4,2%
+
+Ricaricate: 2 prenotazioni in INF1
