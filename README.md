@@ -2,6 +2,8 @@
 
 Applicazione Java da console per gestire le prenotazioni dei laboratori di una scuola, con controllo dei conflitti, verifica delle postazioni, calcolo dell'occupazione settimanale e salvataggio su file CSV.
 
+Demo visiva e interattiva su GitHub Pages: https://pakotocci-ux.github.io/prenotazioni-laboratori-java/
+
 ## Funzionalità
 
 - Registrazione di laboratori di informatica, elettronica e chimica.
@@ -20,6 +22,9 @@ Applicazione Java da console per gestire le prenotazioni dei laboratori di una s
 prenotazioni-laboratori-java/
 ├── README.md
 ├── output-esempio.txt
+├── .gitignore
+├── docs/
+│   └── index.md
 └── src/
     └── Main.java
 ```
