@@ -85,3 +85,7 @@ INF1;2027-01-11;2;Rossi;4AI;22
 - Collezioni `Map`, `List`, `HashMap`, `ArrayList` e `TreeMap`
 - Stream API e lambda expression
 - Lettura e scrittura di file con `java.nio.file.Files`
+
+## Copyright e utilizzo
+
+© 2026 Pasquale Tocci. Tutti i diritti riservati. Il codice è pubblicato esclusivamente per consultazione e presentazione del portfolio; copia, modifica, distribuzione e riutilizzo richiedono autorizzazione scritta. Vedi il file LICENSE.
