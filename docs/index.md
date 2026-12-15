@@ -257,6 +257,7 @@ font-size:.92rem; line-height:1.55;
 </section>
 
 <p class="footer-note">Progetto Java da console · Demo interattiva GitHub Pages</p>
+<p class="footer-note">© 2026 Pasquale Tocci. Tutti i diritti riservati. Copia, modifica e riutilizzo richiedono autorizzazione scritta.</p>
 
 <script>
 const labs = [
